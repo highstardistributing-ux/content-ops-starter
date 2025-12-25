@@ -1,15 +1,12 @@
 ---
-title: Case study 1
-slug: case-study-1
-date: '2022-01-05'
+title: Product 1
+slug: Product 1
+date: '2025-12-24'
 excerpt: >-
-  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ante lorem,
-  tincidunt ac leo efficitur, feugiat tempor odio. Curabitur at auctor sapien.
-  Etiam at cursus enim. Suspendisse sed augue tortor. Nunc eu magna vitae lorem
-  pellentesque fermentum. Sed in facilisis dui.
+  This is a description of the first product that I am going to launch.
 featuredImage:
   url: /images/img-placeholder.svg
-  altText: Case study 1
+  altText: image of product 1
   styles:
     self:
       borderRadius: large
@@ -26,12 +23,10 @@ bottomSections:
           - pr-7
     type: DividerSection
   - items:
-      - title: About Company
-        tagline: This is the tagline
+      - title: About High Star Distributing
+        tagline: Quality, all ways and always.
         subtitle: >-
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ante
-          lorem, tincidunt ac leo efficitur, feugiat tempor odio. Curabitur at
-          auctor sapien.
+          High Star Distributing is dedicated to 
         image:
           url: /images/telus-logo.svg
           altText: Company logo
